@@ -1,0 +1,262 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: lightgrey;
+}
+
+header {
+  background-color: #f57224;
+}
+
+
+
+.Top-header {
+  font-size: 11px;
+  height: 40px;
+
+}
+
+/* hide dropdown */
+.daraz-dropdown .dropdown-content {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  padding: 10px;
+  display: none;
+  z-index: 1000;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* image size */
+.daraz-dropdown img {
+  width: 250px;
+}
+
+/* show on hover */
+.daraz-dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+.hover-nav a:hover {
+  color: lightgray !important;
+}
+
+.Bottom-header {
+  height: 64px;
+}
+
+.Bottom-header img {
+  max-height: 40px;
+}
+
+/* Search */
+.search input {
+  border-radius: 0;
+}
+
+.search-icon {
+  width: 45px;
+  background: #ffe1d2;
+  color: #f57224;
+}
+
+/* Cart */
+.shoping i {
+  color: white;
+  font-size: 26px;
+}
+
+
+.ID7 {
+  color: #f57224;
+  background-color: white;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+.card strong{
+  color: #f57224;
+}
+.card-img-top {
+  height: 200px; 
+    object-fit: cover;
+    width: 100%;
+}
+:root {
+  --text-gray: #888;
+  --heading-gray: #424242;
+  --bg-light: #f4f4f4;
+  --link-color: #0f136d;
+  /* Daraz specific link blue */
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #fff;
+  color: var(--text-gray);
+}
+
+.footer-payment-section {
+  padding: 30px 0;
+  border-top: 1px solid #e2e2e2;
+}
+
+.section-title {
+  font-size: 1.1rem;
+  color: var(--heading-gray);
+  margin-bottom: 20px;
+}
+
+.payment-logo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.payment-logo-grid img {
+  height: 35px;
+  width: auto;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  padding: 2px;
+  background: white;
+}
+
+.verified-logo {
+  height: 45px;
+}
+
+/* SEO Content Styling */
+.footer-seo-section {
+  background-color: var(--bg-light);
+  padding: 40px 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.seo-heading {
+  font-size: 1.1rem;
+  color: var(--heading-gray);
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.seo-subheading {
+  font-weight: bold;
+  color: #666;
+  display: block;
+  margin-top: 15px;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+
+.seo-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 10px;
+  margin-top: 5px;
+}
+
+.seo-links span {
+  color: #777;
+  cursor: pointer;
+}
+
+.seo-links span:hover {
+  text-decoration: underline;
+  color: var(--link-color);
+}
+
+.seo-text {
+  text-align: justify;
+  color: #777;
+}
+
+
+/* Sell-on-draz  Page ***************************************************************/
+.categories1 {
+  background: white;
+
+}
+
+.categories1 h5 {
+  color: #0f136d;
+  height: 40px;
+}
+
+
+.main-onsell {
+  background-image: url('../image/sellondrazbackground.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 400px;
+
+}
+.categories-2{
+  height: 550px;
+  border: 1px solid red;
+  border-radius: 6px;
+  background: linear-gradient(to right,#9467ff,#6826ff #6b2bff);
+  margin-top: 30px;
+}
+.heading h1{
+color: #fe8e00;
+margin-top: 30px;
+margin-bottom: 60px;
+}
+.heading .col-md-2{
+  border: 6px dashed white;
+  border-radius: 10px;
+  height: 200px;
+  margin-bottom: 50px;
+}
+ h3{
+  font-size: 12;
+}
+.bt1{
+   background: linear-gradient(to right,#5f39b8,#1e71ff);
+ 
+  height: 40px;
+  
+}
+ .categories-3 img{
+  width: 100%;
+ }
+ .con1{
+  background-color: lightgray;
+ }
+ .contain1{
+  background-color: white;
+  margin-top: 50px;
+ 
+ }
+.s1{
+background: linear-gradient(to right,red,orange);
+color: white;
+
+}
+.c1 .card{
+  height: 350px !important;
+  object-fit: cover !important;
+}
+.icon img{
+margin-left: 30px ;
+margin-top: 10px;
+}
+
+/* signup/login */****************************
+.modal-content { border-radius: 16px; }
+    .nav-tabs .nav-link { border: none; background: none; color: #333; font-size: 1rem; }
+    .nav-tabs .nav-link.active { color: #a86b32; border-bottom: 2px solid #a86b32; background: none; }
+    .btn-close { font-size: 1.2rem; }
+    .btn-light.border { border-radius: 6px; }
+    .form-control { border-radius: 8px; }
+    .btn-primary { background: #a86b32; border: none; }
+    .btn-primary:hover { background: #8a5527; }

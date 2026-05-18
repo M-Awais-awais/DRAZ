@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <title>Sell on Draz.pk - Start Your Online Store Today</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Start selling on Draz.pk. Reach millions of customers, easy shipping, secure payments, and seller support.">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="CSS/styles.css">
+  <link rel="stylesheet" href="product.js">
+  
+  <style>
+    .hero-section {
+      background: linear-gradient(135deg, #f57224 0%, #ff8a50 100%);
+      padding: 60px 20px;
+      color: white;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+
+    .hero-section h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero-section p {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .hero-section .btn {
+      padding: 12px 40px;
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 4px;
+    }
+
+    .btn-sell {
+      background-color: white;
+      color: #f57224;
+      border: none;
+    }
+
+    .btn-sell:hover {
+      background-color: #f0f0f0;
+      color: #f57224;
+    }
+
+    .benefits-section {
+      padding: 50px 0;
+    }
+
+    .benefit-card {
+      text-align: center;
+      padding: 30px 20px;
+      border-radius: 8px;
+      background: white;
+      border: 1px solid #e8e8e8;
+      margin-bottom: 20px;
+      transition: all 0.3s ease;
+    }
+
+    .benefit-card:hover {
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      transform: translateY(-5px);
+    }
+
+    .benefit-card i {
+      font-size: 48px;
+      color: #f57224;
+      margin-bottom: 20px;
+    }
+
+    .benefit-card h4 {
+      color: #424242;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .benefit-card p {
+      color: #999;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .steps-section {
+      background-color: #f5f5f5;
+      padding: 50px 0;
+    }
+
+    .step-item {
+      position: relative;
+      padding: 30px;
+      background: white;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      border-left: 4px solid #f57224;
+    }
+
+    .step-number {
+      display: inline-block;
+      width: 45px;
+      height: 45px;
+      background-color: #f57224;
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 45px;
+      font-weight: bold;
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+
+    .step-item h5 {
+      color: #424242;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .step-item p {
+      color: #777;
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px 0;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+    }
+
+    .feature-item i {
+      color: #f57224;
+      font-size: 24px;
+      margin-top: 5px;
+      min-width: 30px;
+    }
+
+    .feature-item h5 {
+      color: #424242;
+      font-weight: 600;
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+
+    .feature-item p {
+      color: #999;
+      font-size: 13px;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .stats-section {
+      background: white;
+      padding: 40px 0;
+    }
+
+    .stat-box {
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #f57224;
+      margin-bottom: 10px;
+    }
+
+    .stat-label {
+      color: #777;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .cta-section {
+      background: linear-gradient(135deg, #f57224 0%, #ff8a50 100%);
+      padding: 60px 20px;
+      color: white;
+      border-radius: 8px;
+      text-align: center;
+      margin: 40px 0;
+    }
+
+    .cta-section h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 30px;
+    }
+
+    .cta-section .btn {
+      padding: 15px 50px;
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 4px;
+      background-color: white;
+      color: #f57224;
+      border: none;
+      transition: all 0.3s;
+    }
+
+    .cta-section .btn:hover {
+      background-color: #f0f0f0;
+      color: #f57224;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 768px) {
+      .hero-section h1 {
+        font-size: 1.8rem;
+      }
+
+      .hero-section p {
+        font-size: 1rem;
+      }
+
+      .benefit-card i {
+        font-size: 36px;
+      }
+
+      .cta-section h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="sticky-top">
+    <div class="container-fluid">
+
+      <!-- TOP HEADER -->
+          <div class="Top-header d-flex justify-content-end">
+        <ul class="list-unstyled d-flex justify-content-end gap-2 gap-md-3 mb-0 hover-nav">
+             <li class="nav-item position-relative daraz-dropdown">
+                        <a class="nav-link text-white" href="#">
+                            SAVE MORE ON APP
+                        </a>
+
+                        <div class="dropdown-content">
+                            <a href="#">
+                                <img src="image/save-on.png" alt="Save on App">
+                            </a>
+                        </div>
+                    </li>
+          <li><a class="nav-link text-white" href="sell-on-draz.html">SELL ON DRAZ</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link text-white dropdown-toggle" href="#" id="helpDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              HELP & SUPPORT
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end bg-orange" aria-labelledby="helpDropdown" style="background:#f57224; border:none;">
+              <li><a class="dropdown-item text-white" href="#">Help Center</a></li>
+              <li><a class="dropdown-item text-white" href="#">Order Tracking</a></li>
+              <li><a class="dropdown-item text-white" href="#">Returns & Refunds</a></li>
+              <li><a class="dropdown-item text-white" href="#">Payment Issues</a></li>
+              <li><a class="dropdown-item text-white" href="#">Account & Security</a></li>
+              <li><a class="dropdown-item text-white" href="#">Shipping Information</a></li>
+              <li><hr class="dropdown-divider" style="border-color:#fff;"></li>
+              <li><a class="dropdown-item text-white" href="#">Contact Us</a></li>
+            </ul>
+          </li>
+        <li><a class="nav-link text-white" href="#" data-bs-toggle="modal" data-bs-target="#authModal">LOGIN</a></li>
+          <li><a class="nav-link text-white" href="#" data-bs-toggle="modal" data-bs-target="#authModal" onclick="showSignupTab()">SIGN UP</a></li>
+          <li><a class="nav-link text-white" href="#">زبان تبدیل کریں</a></li>
+      
+        </ul>
+      </div>
+
+
+      <!-- BOTTOM HEADER -->
+      <div class="container px-2 px-md-0">
+        <div class="row align-items-center Bottom-header gy-2">
+          <div class="col-4 col-sm-3 col-md-2">
+            <a href="index.html" class="nav-link p-0">
+              <img src="image/logo.png" class="img-fluid" alt="Draz Logo" style="max-height: 45px;">
+            </a>
+          </div>
+           <div class="col-7 col-md-8">
+            <form class="d-flex search">
+              <input type="text" class="form-control" placeholder="Search in Daraz">
+              <div class="search-icon d-flex align-items-center justify-content-center">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </div>
+            </form>
+          </div>
+
+          <!-- CART -->
+          <div class="col-2 text-end shoping float-sm-end ">
+            <a href="#" ><i class="fa-solid fa-cart-shopping "></i></a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </header>
+ <!-- Auth Modal -->
+  <div class="modal fade" id="authModal" tabindex="-1" aria-labelledby="authModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header border-0 pb-0">
+          <ul class="nav nav-tabs modal-title w-100" id="authTab" role="tablist" style="border-bottom: none;">
+            <li class="nav-item flex-fill text-center" role="presentation">
+              <button class="nav-link active fw-bold" id="password-tab" data-bs-toggle="tab" data-bs-target="#password" type="button" role="tab" aria-controls="password" aria-selected="true" style="border: none;">Password</button>
+            </li>
+            <li class="nav-item flex-fill text-center" role="presentation">
+              <button class="nav-link fw-bold" id="phone-tab" data-bs-toggle="tab" data-bs-target="#phone" type="button" role="tab" aria-controls="phone" aria-selected="false" style="border: none;">Phone Number</button>
+            </li>
+            <li class="ms-auto">
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </li>
+          </ul>
+        </div>
+        <div class="modal-body pt-0">
+          <div class="tab-content" id="authTabContent">
+            <div class="tab-pane fade show active" id="password" role="tabpanel" aria-labelledby="password-tab">
+              <form>
+                <div class="mb-3">
+                  <input type="text" class="form-control" placeholder="Please enter your Phone or Email">
+                </div>
+                <div class="mb-3 position-relative">
+                  <input type="password" class="form-control" placeholder="Please enter your password" id="loginPasswordInput">
+                  <span class="position-absolute top-50 end-0 translate-middle-y me-3" style="cursor:pointer;" onclick="togglePassword()">
+                    <i class="fa-regular fa-eye" id="eyeIcon"></i>
+                  </span>
+                </div>
+                <div class="mb-2 text-end">
+                  <a href="#" class="text-muted small">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn w-100 mb-2" style="background:#a86b32;color:#fff;font-weight:600;">LOGIN</button>
+                <div class="text-center mb-2">
+                  <span class="small text-muted">Don't have an account? <a href="#" class="text-primary" onclick="showSignupTab()">Sign up</a></span>
+                </div>
+                <div class="text-center mb-2">
+                  <span class="small text-muted">Or, login with</span>
+                </div>
+                <div class="d-flex justify-content-center gap-3 mb-2">
+                  <button type="button" class="btn btn-light border"><i class="fab fa-google me-2"></i>Google</button>
+                  <button type="button" class="btn btn-light border"><i class="fab fa-facebook me-2"></i>Facebook</button>
+                </div>
+              </form>
+            </div>
+            <div class="tab-pane fade" id="phone" role="tabpanel" aria-labelledby="phone-tab">
+              <form>
+                <div class="mb-3">
+                  <input type="text" class="form-control" placeholder="Please enter your Phone Number">
+                </div>
+                <div class="mb-3 position-relative">
+                  <input type="password" class="form-control" placeholder="Please enter your password" id="phonePasswordInput">
+                  <span class="position-absolute top-50 end-0 translate-middle-y me-3" style="cursor:pointer;" onclick="togglePhonePassword()">
+                    <i class="fa-regular fa-eye" id="eyeIconPhone"></i>
+                  </span>
+                </div>
+                <div class="mb-2 text-end">
+                  <a href="#" class="text-muted small">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn w-100 mb-2" style="background:#a86b32;color:#fff;font-weight:600;">LOGIN</button>
+                <div class="text-center mb-2">
+                  <span class="small text-muted">Don't have an account? <a href="#" class="text-primary" onclick="showSignupTab()">Sign up</a></span>
+                </div>
+                <div class="text-center mb-2">
+                  <span class="small text-muted">Or, login with</span>
+                </div>
+                <div class="d-flex justify-content-center gap-3 mb-2">
+                  <button type="button" class="btn btn-light border"><i class="fab fa-google me-2"></i>Google</button>
+                  <button type="button" class="btn btn-light border"><i class="fab fa-facebook me-2"></i>Facebook</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <style>
+    
+  </style>
+  
+  <main style="background-color: #f5f5f5;">
+    <!-- HERO SECTION -->
+    <div class="container mt-4">
+      <div class="hero-section">
+        <h1><i class="fas fa-store me-2"></i>Start Selling on Draz.pk Today</h1>
+        <p>Reach millions of customers across Pakistan and grow your business with Pakistan's largest online marketplace.</p>
+        <button class="btn btn-sell"><i class="fas fa-arrow-right me-2"></i>Start FREE Registration</button>
+      </div>
+    </div>
+
+    <!-- STATISTICS -->
+    <div class="stats-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3 col-6">
+            <div class="stat-box">
+              <div class="stat-number">5M+</div>
+              <div class="stat-label">Monthly Active Buyers</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="stat-box">
+              <div class="stat-number">50K+</div>
+              <div class="stat-label">Active Sellers</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="stat-box">
+              <div class="stat-number">100K+</div>
+              <div class="stat-label">Products Listed</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="stat-box">
+              <div class="stat-number">24/7</div>
+              <div class="stat-label">Seller Support</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BENEFITS SECTION -->
+    <section class="benefits-section">
+      <div class="container">
+        <h2 style="text-align: center; margin-bottom: 50px; color: #424242; font-weight: 700;">Why Sell on Draz?</h2>
+        <div class="row">
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <i class="fas fa-globe"></i>
+              <h4>Largest Marketplace</h4>
+              <p>Access millions of buyers and reach across all major cities in Pakistan with a single catalog.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <i class="fas fa-shipping-fast"></i>
+              <h4>Easy Logistics</h4>
+              <p>Hassle-free shipping with our integrated delivery partners and dedicated seller support.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <i class="fas fa-lock"></i>
+              <h4>Secure Payments</h4>
+              <p>Get paid securely with multiple payment options and guaranteed seller protection.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <i class="fas fa-chart-line"></i>
+              <h4>Grow Your Business</h4>
+              <p>Advanced analytics and tools to track performance and increase your sales consistently.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <i class="fas fa-headset"></i>
+              <h4>24/7 Support</h4>
+              <p>Dedicated seller support team available round the clock to assist with any questions.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <i class="fas fa-tools"></i>
+              <h4>Seller Tools</h4>
+              <p>Powerful dashboard with inventory management, order tracking, and promotional tools.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <i class="fas fa-user-check"></i>
+              <h4>Verified Sellers</h4>
+              <p>Join our verified seller program and get featured with a seller badge for more credibility.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <i class="fas fa-percent"></i>
+              <h4>Low Commission</h4>
+              <p>Competitive commission rates starting from 2% to help maximize your profits.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO SELL SECTION -->
+    <div class="steps-section">
+      <div class="container">
+        <h2 style="text-align: center; margin-bottom: 40px; color: #424242; font-weight: 700;">How to Start Selling</h2>
+        <div class="row">
+          <div class="col-md-6 col-lg-3">
+            <div class="step-item">
+              <div class="step-number">1</div>
+              <h5>Sign Up</h5>
+              <p>Create an account with your email and mobile number. It takes less than 5 minutes.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="step-item">
+              <div class="step-number">2</div>
+              <h5>Verify Details</h5>
+              <p>Complete your seller profile with shop details, address, and banking information.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="step-item">
+              <div class="step-number">3</div>
+              <h5>Upload Products</h5>
+              <p>Add your products with images, descriptions, and prices to your online store.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="step-item">
+              <div class="step-number">4</div>
+              <h5>Start Selling</h5>
+              <p>Get listed on Draz and start receiving orders from millions of buyers today.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- KEY FEATURES SECTION -->
+    <section style="background: white; padding: 50px 0;">
+      <div class="container">
+        <h2 style="text-align: center; margin-bottom: 50px; color: #424242; font-weight: 700;">Seller Features</h2>
+        <div class="features-grid">
+          <div class="feature-item">
+            <i class="fas fa-chart-bar"></i>
+            <div>
+              <h5>Seller Dashboard</h5>
+              <p>Track orders, sales, and performance metrics in real-time from your seller dashboard.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-box"></i>
+            <div>
+              <h5>Inventory Management</h5>
+              <p>Manage stock levels, sync inventory across channels, and avoid overselling.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-bullhorn"></i>
+            <div>
+              <h5>Marketing Tools</h5>
+              <p>Run promotional campaigns, set flash sales, and boost visibility of your products.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-redo"></i>
+            <div>
+              <h5>Easy Returns</h5>
+              <p>Simple return and refund process with automated workflows and customer communication.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-mobile-alt"></i>
+            <div>
+              <h5>Mobile App</h5>
+              <p>Manage your store on-the-go with our seller mobile application available on iOS and Android.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-book"></i>
+            <div>
+              <h5>Seller Academy</h5>
+              <p>Access training resources, webinars, and guides to improve your selling skills.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <div class="container">
+      <div class="cta-section">
+        <h2>Ready to Start Your Journey?</h2>
+        <p style="font-size: 1.1rem; margin-bottom: 30px;">Join thousands of successful sellers on Draz.pk and grow your business today.</p>
+        <button class="btn"><i class="fas fa-rocket me-2"></i>Register Now - It's Free!</button>
+        <p style="margin-top: 20px; font-size: 0.95rem;"><strong>Need Help?</strong> Contact our seller support team at <strong>seller.support@draz.pk</strong></p>
+      </div>
+    </div>
+
+  </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <footer>
+    <footer class="bg-light pt-5 mt-5 border-top">
+      <div class="container">
+        <div class="row">
+          <div class="coL ">
+            <h6 class="text-center mb-5 ID10 m-auto">LOAD MORE</h6>
+          </div>
+        </div>
+        <div class="row">
+
+          <!-- Customer Care -->
+          <div class="col-md-3 col-6 mb-4">
+            <h6 class="fw-bold">Customer Care</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#" class="text-decoration-none text-dark">Help Center</a></li>
+              <li><a href="#" class="text-decoration-none text-dark">How to Buy</a></li>
+              <li><a href="#" class="text-decoration-none text-dark">Returns & Refunds</a></li>
+              <li><a href="#" class="text-decoration-none text-dark">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- About -->
+          <div class="col-md-3 col-6 mb-4">
+            <h6 class="fw-bold">About Daraz</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#" class="text-decoration-none text-dark">About Us</a></li>
+              <li><a href="#" class="text-decoration-none text-dark">Careers</a></li>
+              <li><a href="#" class="text-decoration-none text-dark">Terms & Conditions</a></li>
+              <li><a href="#" class="text-decoration-none text-dark">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <!-- Payment -->
+          <div class="col-md-3 col-6 mb-4">
+            <h6 class="fw-bold">Payment Methods</h6>
+            <div class="d-flex gap-2 flex-wrap">
+              <img src="image/jaz.png" width="40">
+              <img src="image/visa.png" width="40">
+              <img src="image/easypasa.png" width="40">
+            </div>
+          </div>
+
+          <!-- App & Social -->
+          <div class="col-md-3 col-6 mb-4">
+            <h6 class="fw-bold">Follow Us</h6>
+            <div class="d-flex gap-3 fs-5">
+              <a href="#" class="text-dark"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#" class="text-dark"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="text-dark"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#" class="text-dark"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+        </div>
+    
+
+    <div class="footer-seo-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="seo-heading">How Daraz Transformed Online Shopping in Pakistan</h5>
+                    <p class="seo-text">
+                        Daraz first made waves in Pakistan's e-commerce market after its introduction in 2012. We have since grown to become Pakistan's largest platform for online shopping.
+                    </p>
+                    <span class="seo-subheading">Shop from Verified Vendors</span>
+                    <p class="seo-text">Daraz understands that online shopping in Pakistan comes with its fair share of risks. This is why we created Daraz Mall.</p>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="seo-heading">Top Categories & Brands</h5>
+                    <span class="seo-subheading">MOBILE PHONES IN PAKISTAN</span>
+                    <div class="seo-links">
+                        <span>Apple iPhones</span>, <span>Honor Mobiles</span>, <span>Huawei Mobiles</span>, <span>Tecno Mobiles</span>, <span>Redmi Mobiles</span>, <span>Oppo Mobiles</span>
+                    </div>
+                    
+                    <span class="seo-subheading">LATEST LAPTOPS</span>
+                    <div class="seo-links">
+                        <span>Dell Laptops</span>, <span>HP Laptops</span>, <span>Lenovo Laptops</span>, <span>Macbook Pro 13</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="seo-heading">&nbsp;</h5> <span class="seo-subheading">WOMEN'S FASHION</span>
+                    <div class="seo-links">
+                        <span>Al-Karam Studio</span>, <span>Warda</span>, <span>Limelight</span>, <span>Sana Safinaz</span>, <span>Gul Ahmed</span>
+                    </div>
+
+                    <span class="seo-subheading">ONLINE GROCERY STORE</span>
+                    <div class="seo-links">
+                        <span>Oil & Ghee</span>, <span>Basmati Rice</span>, <span>Dried Fruits</span>, <span>Chocolates</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="seo-heading">&nbsp;</h5>
+                    <span class="seo-subheading">ONLINE BOOK STORE</span>
+                    <div class="seo-links">
+                        <span>English Books</span>, <span>Islamic Books</span>, <span>History Books</span>, <span>Harry Potter</span>, <span>Namal Novel</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <!-- Bottom Bar -->
+        <div class="text-center py-3 mt-3 border-top small text-muted">
+          © 2026 Daraz Clone | All Rights Reserved
+        </div>
+      </div>
+    </footer>
+  </footer>
+
+  <!-- Bootstrap JavaScript Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+    integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
